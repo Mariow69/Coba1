@@ -1,0 +1,49 @@
+body {
+    background-color: #ededed;
+}
+.navbar {
+    background-color: #ffc107;
+    box-shadow: 0 2px 4px rgba(0,0,0,.1);
+}
+
+.card {
+    background-color: #ededed;
+    width: 100%; /* Memastikan lebar gambar sesuai containernya */
+    object-fit: cover; /* Penting jika Anda mengatur max-height */
+    transition: transform .2s;
+    border-radius: 15px;
+}
+.card:hover {
+
+    transform: scale(1.03);
+}
+.card-img-top {
+    background-color: #d8e2ed;
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-top-left-radius: 15px;
+    border-top-right-radius: 15px;
+}
+
+.card-header{
+    background-color: #ffc107;
+    text-align: center;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.footer{
+    background-color: #ffc107;
+    color: rgb(72, 58, 58);
+    padding: 20px 0;
+    text-align: center;
+    margin-top: 40px;
+    position: relative;
+    bottom: 0;
+    width: 100%;
+    box-shadow: 0 -2px 4px rgba(0,0,0,.1);
+}
+
+
+
+
